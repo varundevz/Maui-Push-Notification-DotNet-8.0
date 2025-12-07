@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "RV5wMrXDMfs=",
+  "dgSpecHash": "yScwwFjEoWk=",
   "success": true,
   "projectFilePath": "/Users/praveshkumar/Desktop/Maui_App_Notification/Maui_App_Notification.csproj",
   "expectedPackageFiles": [
@@ -24,6 +24,7 @@
     "/Users/praveshkumar/.nuget/packages/microsoft.maui.graphics/8.0.100/microsoft.maui.graphics.8.0.100.nupkg.sha512",
     "/Users/praveshkumar/.nuget/packages/microsoft.maui.resizetizer/8.0.100/microsoft.maui.resizetizer.8.0.100.nupkg.sha512",
     "/Users/praveshkumar/.nuget/packages/microsoft.net.illink.tasks/8.0.22/microsoft.net.illink.tasks.8.0.22.nupkg.sha512",
+    "/Users/praveshkumar/.nuget/packages/system.runtime.interopservices.nfloat.internal/6.0.1/system.runtime.interopservices.nfloat.internal.6.0.1.nupkg.sha512",
     "/Users/praveshkumar/.nuget/packages/xamarin.android.glide/4.15.1.2/xamarin.android.glide.4.15.1.2.nupkg.sha512",
     "/Users/praveshkumar/.nuget/packages/xamarin.android.glide.annotations/4.15.1.2/xamarin.android.glide.annotations.4.15.1.2.nupkg.sha512",
     "/Users/praveshkumar/.nuget/packages/xamarin.android.glide.disklrucache/4.15.1.2/xamarin.android.glide.disklrucache.4.15.1.2.nupkg.sha512",
@@ -95,6 +96,10 @@
     "/Users/praveshkumar/.nuget/packages/xamarin.androidx.viewpager2/1.0.0.21/xamarin.androidx.viewpager2.1.0.0.21.nupkg.sha512",
     "/Users/praveshkumar/.nuget/packages/xamarin.androidx.window/1.1.0.1/xamarin.androidx.window.1.1.0.1.nupkg.sha512",
     "/Users/praveshkumar/.nuget/packages/xamarin.androidx.window.extensions.core.core/1.0.0.1/xamarin.androidx.window.extensions.core.core.1.0.0.1.nupkg.sha512",
+    "/Users/praveshkumar/.nuget/packages/xamarin.build.download/0.11.0/xamarin.build.download.0.11.0.nupkg.sha512",
+    "/Users/praveshkumar/.nuget/packages/xamarin.firebase.ios.cloudmessaging/8.10.0.3/xamarin.firebase.ios.cloudmessaging.8.10.0.3.nupkg.sha512",
+    "/Users/praveshkumar/.nuget/packages/xamarin.firebase.ios.core/8.10.0.3/xamarin.firebase.ios.core.8.10.0.3.nupkg.sha512",
+    "/Users/praveshkumar/.nuget/packages/xamarin.firebase.ios.installations/8.10.0.3/xamarin.firebase.ios.installations.8.10.0.3.nupkg.sha512",
     "/Users/praveshkumar/.nuget/packages/xamarin.google.android.material/1.9.0.2/xamarin.google.android.material.1.9.0.2.nupkg.sha512",
     "/Users/praveshkumar/.nuget/packages/xamarin.google.code.findbugs.jsr305/3.0.2.9/xamarin.google.code.findbugs.jsr305.3.0.2.9.nupkg.sha512",
     "/Users/praveshkumar/.nuget/packages/xamarin.google.crypto.tink.android/1.10.0/xamarin.google.crypto.tink.android.1.10.0.nupkg.sha512",

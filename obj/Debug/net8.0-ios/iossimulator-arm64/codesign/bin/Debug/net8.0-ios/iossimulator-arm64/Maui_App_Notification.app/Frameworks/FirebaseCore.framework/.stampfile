@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - /Users/praveshkumar/Desktop/Maui_App_Notification/bin/Debug/net8.0-ios/iossimulator-arm64/Maui_App_Notification.app/Frameworks/FirebaseCore.framework

@@ -1,6 +1,39 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
+    <ReferenceNativeSymbol Include="_OBJC_CLASS_$_FIRMessagingMessageInfo">
+      <SymbolType>ObjectiveCClass</SymbolType>
+    </ReferenceNativeSymbol>
+    <ReferenceNativeSymbol Include="_OBJC_CLASS_$_FIRMessaging">
+      <SymbolType>ObjectiveCClass</SymbolType>
+    </ReferenceNativeSymbol>
+    <ReferenceNativeSymbol Include="_OBJC_CLASS_$_FIRMessagingExtensionHelper">
+      <SymbolType>ObjectiveCClass</SymbolType>
+    </ReferenceNativeSymbol>
+    <ReferenceNativeSymbol Include="_FIRFirebaseVersion">
+      <SymbolType>Function</SymbolType>
+    </ReferenceNativeSymbol>
+    <ReferenceNativeSymbol Include="_OBJC_CLASS_$_FIRApp">
+      <SymbolType>ObjectiveCClass</SymbolType>
+    </ReferenceNativeSymbol>
+    <ReferenceNativeSymbol Include="_OBJC_CLASS_$_FIRConfiguration">
+      <SymbolType>ObjectiveCClass</SymbolType>
+    </ReferenceNativeSymbol>
+    <ReferenceNativeSymbol Include="_OBJC_CLASS_$_FIROptions">
+      <SymbolType>ObjectiveCClass</SymbolType>
+    </ReferenceNativeSymbol>
+    <ReferenceNativeSymbol Include="_FIRInstallationIDDidChangeNotification">
+      <SymbolType>Field</SymbolType>
+    </ReferenceNativeSymbol>
+    <ReferenceNativeSymbol Include="_kFIRInstallationIDDidChangeNotificationAppNameKey">
+      <SymbolType>Field</SymbolType>
+    </ReferenceNativeSymbol>
+    <ReferenceNativeSymbol Include="_OBJC_CLASS_$_FIRInstallations">
+      <SymbolType>ObjectiveCClass</SymbolType>
+    </ReferenceNativeSymbol>
+    <ReferenceNativeSymbol Include="_OBJC_CLASS_$_FIRInstallationsAuthTokenResult">
+      <SymbolType>ObjectiveCClass</SymbolType>
+    </ReferenceNativeSymbol>
     <ReferenceNativeSymbol Include="_xamarin_CGPoint__VNNormalizedFaceBoundingBoxPointForLandmarkPoint_Vector2_CGRect_nuint_nuint_string">
       <SymbolType>Function</SymbolType>
     </ReferenceNativeSymbol>

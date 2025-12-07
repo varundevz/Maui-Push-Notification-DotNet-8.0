@@ -49,6 +49,9 @@
 /Users/praveshkumar/Desktop/Maui_App_Notification/bin/Debug/net8.0-ios/iossimulator-arm64/publish/../Maui_App_Notification.app/Microsoft.Maui.dll
 /Users/praveshkumar/Desktop/Maui_App_Notification/bin/Debug/net8.0-ios/iossimulator-arm64/publish/../Maui_App_Notification.app/Microsoft.Maui.Essentials.dll
 /Users/praveshkumar/Desktop/Maui_App_Notification/bin/Debug/net8.0-ios/iossimulator-arm64/publish/../Maui_App_Notification.app/Microsoft.Maui.Graphics.dll
+/Users/praveshkumar/Desktop/Maui_App_Notification/bin/Debug/net8.0-ios/iossimulator-arm64/publish/../Maui_App_Notification.app/Firebase.CloudMessaging.dll
+/Users/praveshkumar/Desktop/Maui_App_Notification/bin/Debug/net8.0-ios/iossimulator-arm64/publish/../Maui_App_Notification.app/Firebase.Core.dll
+/Users/praveshkumar/Desktop/Maui_App_Notification/bin/Debug/net8.0-ios/iossimulator-arm64/publish/../Maui_App_Notification.app/Firebase.Installations.dll
 /Users/praveshkumar/Desktop/Maui_App_Notification/bin/Debug/net8.0-ios/iossimulator-arm64/publish/../Maui_App_Notification.app/Maui_App_Notification.dll
 /Users/praveshkumar/Desktop/Maui_App_Notification/bin/Debug/net8.0-ios/iossimulator-arm64/publish/../Maui_App_Notification.app/Microsoft.CSharp.dll
 /Users/praveshkumar/Desktop/Maui_App_Notification/bin/Debug/net8.0-ios/iossimulator-arm64/publish/../Maui_App_Notification.app/Microsoft.VisualBasic.Core.dll

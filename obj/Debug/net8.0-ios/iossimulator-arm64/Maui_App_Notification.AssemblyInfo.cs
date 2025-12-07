@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Maui_App_Notification")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+bdd4cadde522b24e2ba5526192ecba21d7ea0583")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+06982e2cc782bc137fff70b770965056b2689db6")]
 [assembly: System.Reflection.AssemblyProductAttribute("Maui_App_Notification")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Maui_App_Notification")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

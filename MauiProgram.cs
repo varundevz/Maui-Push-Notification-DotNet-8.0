@@ -1,9 +1,12 @@
 ﻿using Microsoft.Extensions.Logging;
+using Maui_App_Notification.Services;
 
 namespace Maui_App_Notification;
 
 public static class MauiProgram
 {
+	public static IServiceProvider? Services { get; private set; }
+
 	public static MauiApp CreateMauiApp()
 	{
 		var builder = MauiApp.CreateBuilder();
@@ -19,6 +22,11 @@ public static class MauiProgram
 		builder.Logging.AddDebug();
 #endif
 
-		return builder.Build();
+		// Register Firebase Notification Service
+		builder.Services.AddSingleton<IFirebaseNotificationService, FirebaseNotificationService>();
+
+		var app = builder.Build();
+		Services = app.Services;
+		return app;
 	}
 }
